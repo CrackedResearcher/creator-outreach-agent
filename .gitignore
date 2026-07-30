@@ -1,0 +1,19 @@
+# context file, not committed
+CONTEXT.md
+
+# env
+.env
+.venv/
+
+# python
+__pycache__/
+*.py[cod]
+
+# django
+db.sqlite3
+/staticfiles/
+*.log
+
+# os / editor
+.DS_Store
+.idea/
